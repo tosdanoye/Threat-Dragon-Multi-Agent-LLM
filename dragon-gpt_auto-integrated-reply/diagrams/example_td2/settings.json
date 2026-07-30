@@ -1,0 +1,52 @@
+[
+  {
+    "provider": "ollama",
+    "model": "qwen3:8b",
+    "temperature": 0.1,
+    "localModel": true
+  },
+  {
+    "provider": "ollama",
+    "model": "llama3.2",
+    "temperature": 0.1,
+    "localModel": true
+  },
+  {
+    "provider": "ollama",
+    "model": "gpt-oss:120b",
+    "temperature": 0.1,
+    "localModel": false,
+    "baseUrl": "https://ollama.com"
+  },
+  {
+    "provider": "ollama",
+    "model": "qwen3.5",
+    "temperature": 0.1,
+    "localModel": false,
+    "baseUrl": "https://ollama.com"
+  },
+  {
+    "provider": "ollama",
+    "model": "qwen3-coder:30b",
+    "temperature": 0.1,
+    "localModel": true
+  },
+  {
+    "provider": "ollama",
+    "model": "gpt-oss:20b",
+    "temperature": 0.1,
+    "localModel": true
+  },
+  {
+    "provider": "openai",
+    "model": "gpt-4.1-mini",
+    "temperature": 0.1,
+    "localModel": false
+  },
+  {
+    "provider": "anthropic",
+    "model": "claude-haiku-4-5-20251001",
+    "temperature": 0.1,
+    "localModel": false
+  }
+]

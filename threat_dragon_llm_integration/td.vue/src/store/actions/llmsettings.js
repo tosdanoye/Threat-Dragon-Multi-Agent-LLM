@@ -1,0 +1,9 @@
+export const LLM_SETTINGS_SET = 'LLM_SETTINGS_SET';
+export const LLM_SETTINGS_ADD_MODEL = 'LLM_SETTINGS_ADD_MODEL';
+export const LLM_SETTINGS_CLEAR = 'LLM_SETTINGS_CLEAR';
+
+export default {
+    set: LLM_SETTINGS_SET,
+    addModel: LLM_SETTINGS_ADD_MODEL,
+    clear: LLM_SETTINGS_CLEAR,
+};
