@@ -1,4 +1,6 @@
-# Threat-Dragon-Multi-Agent-LLM
+# OWASP Threat-Dragon with Multi-Agent LLM Features
+
+Original repository for this project can be found here: https://github.com/Ivhene/Threat-Dragon-LLM-suggestions
 
 # LLM Suggestions Guide
 This guide is meant to help you get started with using LLM Suggestions in Threat Dragon. This guide is split into four parts: Introduction, Installation, How to use and Demo videos. There is also a section with some additional notes that is helpful right now, but will not be required later. 
