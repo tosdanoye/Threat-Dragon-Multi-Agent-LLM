@@ -1,5 +1,7 @@
 # OWASP Threat-Dragon with Multi-Agent LLM Features
 
+Developer: Ivar Heggøy Nesheim
+
 Original repository for this project can be found here: https://github.com/Ivhene/Threat-Dragon-LLM-suggestions
 
 # LLM Suggestions Guide
